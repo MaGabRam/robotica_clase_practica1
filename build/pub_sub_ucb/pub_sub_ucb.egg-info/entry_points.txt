@@ -1,0 +1,4 @@
+[console_scripts]
+publicador = pub_sub_ucb.pub:main
+subscriptorcito = pub_sub_ucb.sub:main
+

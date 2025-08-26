@@ -1,0 +1,23 @@
+[1.017s] Invoking command in '/home/mariel/Documents/robotica/ucbimt_ws/src/pub_sub_ucb': PYTHONPATH=/home/mariel/Documents/robotica/ucbimt_ws/build/pub_sub_ucb/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/mariel/Documents/robotica/ucbimt_ws/install/pub_sub_ucb/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/pub_sub_ucb build --build-base /home/mariel/Documents/robotica/ucbimt_ws/build/pub_sub_ucb/build install --record /home/mariel/Documents/robotica/ucbimt_ws/build/pub_sub_ucb/install.log --single-version-externally-managed install_data
+[1.382s] running egg_info
+[1.383s] writing ../../build/pub_sub_ucb/pub_sub_ucb.egg-info/PKG-INFO
+[1.383s] writing dependency_links to ../../build/pub_sub_ucb/pub_sub_ucb.egg-info/dependency_links.txt
+[1.384s] writing entry points to ../../build/pub_sub_ucb/pub_sub_ucb.egg-info/entry_points.txt
+[1.384s] writing requirements to ../../build/pub_sub_ucb/pub_sub_ucb.egg-info/requires.txt
+[1.384s] writing top-level names to ../../build/pub_sub_ucb/pub_sub_ucb.egg-info/top_level.txt
+[1.386s] reading manifest file '../../build/pub_sub_ucb/pub_sub_ucb.egg-info/SOURCES.txt'
+[1.393s] adding license file 'LICENSE'
+[1.395s] writing manifest file '../../build/pub_sub_ucb/pub_sub_ucb.egg-info/SOURCES.txt'
+[1.395s] running build
+[1.396s] running build_py
+[1.396s] running install
+[1.397s] running install_lib
+[1.399s] running install_data
+[1.400s] running install_egg_info
+[1.403s] removing '/home/mariel/Documents/robotica/ucbimt_ws/install/pub_sub_ucb/lib/python3.10/site-packages/pub_sub_ucb-0.0.0-py3.10.egg-info' (and everything under it)
+[1.403s] Copying ../../build/pub_sub_ucb/pub_sub_ucb.egg-info to /home/mariel/Documents/robotica/ucbimt_ws/install/pub_sub_ucb/lib/python3.10/site-packages/pub_sub_ucb-0.0.0-py3.10.egg-info
+[1.405s] running install_scripts
+[1.439s] Installing publicador script to /home/mariel/Documents/robotica/ucbimt_ws/install/pub_sub_ucb/lib/pub_sub_ucb
+[1.439s] Installing subscriptorcito script to /home/mariel/Documents/robotica/ucbimt_ws/install/pub_sub_ucb/lib/pub_sub_ucb
+[1.439s] writing list of installed files to '/home/mariel/Documents/robotica/ucbimt_ws/build/pub_sub_ucb/install.log'
+[1.477s] Invoked command in '/home/mariel/Documents/robotica/ucbimt_ws/src/pub_sub_ucb' returned '0': PYTHONPATH=/home/mariel/Documents/robotica/ucbimt_ws/build/pub_sub_ucb/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/mariel/Documents/robotica/ucbimt_ws/install/pub_sub_ucb/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/pub_sub_ucb build --build-base /home/mariel/Documents/robotica/ucbimt_ws/build/pub_sub_ucb/build install --record /home/mariel/Documents/robotica/ucbimt_ws/build/pub_sub_ucb/install.log --single-version-externally-managed install_data

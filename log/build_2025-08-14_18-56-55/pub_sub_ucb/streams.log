@@ -1,0 +1,38 @@
+[1.014s] Invoking command in '/home/mariel/Documents/robotica/ucbimt_ws/src/pub_sub_ucb': PYTHONPATH=/home/mariel/Documents/robotica/ucbimt_ws/build/pub_sub_ucb/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/mariel/Documents/robotica/ucbimt_ws/install/pub_sub_ucb/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/pub_sub_ucb build --build-base /home/mariel/Documents/robotica/ucbimt_ws/build/pub_sub_ucb/build install --record /home/mariel/Documents/robotica/ucbimt_ws/build/pub_sub_ucb/install.log --single-version-externally-managed install_data
+[1.368s] running egg_info
+[1.369s] creating ../../build/pub_sub_ucb/pub_sub_ucb.egg-info
+[1.370s] writing ../../build/pub_sub_ucb/pub_sub_ucb.egg-info/PKG-INFO
+[1.370s] writing dependency_links to ../../build/pub_sub_ucb/pub_sub_ucb.egg-info/dependency_links.txt
+[1.370s] writing entry points to ../../build/pub_sub_ucb/pub_sub_ucb.egg-info/entry_points.txt
+[1.370s] writing requirements to ../../build/pub_sub_ucb/pub_sub_ucb.egg-info/requires.txt
+[1.370s] writing top-level names to ../../build/pub_sub_ucb/pub_sub_ucb.egg-info/top_level.txt
+[1.371s] writing manifest file '../../build/pub_sub_ucb/pub_sub_ucb.egg-info/SOURCES.txt'
+[1.373s] reading manifest file '../../build/pub_sub_ucb/pub_sub_ucb.egg-info/SOURCES.txt'
+[1.373s] adding license file 'LICENSE'
+[1.374s] writing manifest file '../../build/pub_sub_ucb/pub_sub_ucb.egg-info/SOURCES.txt'
+[1.374s] running build
+[1.375s] running build_py
+[1.375s] creating /home/mariel/Documents/robotica/ucbimt_ws/build/pub_sub_ucb/build
+[1.375s] creating /home/mariel/Documents/robotica/ucbimt_ws/build/pub_sub_ucb/build/lib
+[1.375s] creating /home/mariel/Documents/robotica/ucbimt_ws/build/pub_sub_ucb/build/lib/pub_sub_ucb
+[1.375s] copying pub_sub_ucb/__init__.py -> /home/mariel/Documents/robotica/ucbimt_ws/build/pub_sub_ucb/build/lib/pub_sub_ucb
+[1.375s] copying pub_sub_ucb/pub.py -> /home/mariel/Documents/robotica/ucbimt_ws/build/pub_sub_ucb/build/lib/pub_sub_ucb
+[1.375s] running install
+[1.376s] running install_lib
+[1.377s] creating /home/mariel/Documents/robotica/ucbimt_ws/install/pub_sub_ucb/lib/python3.10/site-packages/pub_sub_ucb
+[1.377s] copying /home/mariel/Documents/robotica/ucbimt_ws/build/pub_sub_ucb/build/lib/pub_sub_ucb/__init__.py -> /home/mariel/Documents/robotica/ucbimt_ws/install/pub_sub_ucb/lib/python3.10/site-packages/pub_sub_ucb
+[1.378s] copying /home/mariel/Documents/robotica/ucbimt_ws/build/pub_sub_ucb/build/lib/pub_sub_ucb/pub.py -> /home/mariel/Documents/robotica/ucbimt_ws/install/pub_sub_ucb/lib/python3.10/site-packages/pub_sub_ucb
+[1.378s] byte-compiling /home/mariel/Documents/robotica/ucbimt_ws/install/pub_sub_ucb/lib/python3.10/site-packages/pub_sub_ucb/__init__.py to __init__.cpython-310.pyc
+[1.379s] byte-compiling /home/mariel/Documents/robotica/ucbimt_ws/install/pub_sub_ucb/lib/python3.10/site-packages/pub_sub_ucb/pub.py to pub.cpython-310.pyc
+[1.380s] running install_data
+[1.380s] creating /home/mariel/Documents/robotica/ucbimt_ws/install/pub_sub_ucb/share/ament_index
+[1.380s] creating /home/mariel/Documents/robotica/ucbimt_ws/install/pub_sub_ucb/share/ament_index/resource_index
+[1.380s] creating /home/mariel/Documents/robotica/ucbimt_ws/install/pub_sub_ucb/share/ament_index/resource_index/packages
+[1.380s] copying resource/pub_sub_ucb -> /home/mariel/Documents/robotica/ucbimt_ws/install/pub_sub_ucb/share/ament_index/resource_index/packages
+[1.380s] copying package.xml -> /home/mariel/Documents/robotica/ucbimt_ws/install/pub_sub_ucb/share/pub_sub_ucb
+[1.381s] running install_egg_info
+[1.383s] Copying ../../build/pub_sub_ucb/pub_sub_ucb.egg-info to /home/mariel/Documents/robotica/ucbimt_ws/install/pub_sub_ucb/lib/python3.10/site-packages/pub_sub_ucb-0.0.0-py3.10.egg-info
+[1.385s] running install_scripts
+[1.418s] Installing publicador script to /home/mariel/Documents/robotica/ucbimt_ws/install/pub_sub_ucb/lib/pub_sub_ucb
+[1.418s] writing list of installed files to '/home/mariel/Documents/robotica/ucbimt_ws/build/pub_sub_ucb/install.log'
+[1.455s] Invoked command in '/home/mariel/Documents/robotica/ucbimt_ws/src/pub_sub_ucb' returned '0': PYTHONPATH=/home/mariel/Documents/robotica/ucbimt_ws/build/pub_sub_ucb/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/mariel/Documents/robotica/ucbimt_ws/install/pub_sub_ucb/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/pub_sub_ucb build --build-base /home/mariel/Documents/robotica/ucbimt_ws/build/pub_sub_ucb/build install --record /home/mariel/Documents/robotica/ucbimt_ws/build/pub_sub_ucb/install.log --single-version-externally-managed install_data
